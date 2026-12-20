@@ -13,7 +13,7 @@ chapter: false
 | :--- | :--- |
 | **Họ và tên** | Nguyễn Hồng Nam |
 | **Số điện thoại** | 0913332237 |
-| **Email** | nguyenhongnamnh@gmail.com |
+| **Email** | namnhgcs230165@fpt.edu.vn |
 | **Trường** | Đại học Greenwich Việt Nam |
 | **Ngành** | Công nghệ thông tin |
 | **Lớp** | COS1201 |

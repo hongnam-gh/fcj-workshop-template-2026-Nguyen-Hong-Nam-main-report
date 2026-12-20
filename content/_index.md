@@ -13,7 +13,7 @@ chapter: false
 | :--- | :--- |
 | **Full Name** | Nguyen Hong Nam |
 | **Phone Number** | 0913332237 |
-| **Email** | nguyenhongnamnh@gmail.com |
+| **Email** | namnhgcs230165@fpt.edu.vn |
 | **University** | Greenwich Vietnam |
 | **Major** | Information Technology |
 | **Class** | COS1201 |
