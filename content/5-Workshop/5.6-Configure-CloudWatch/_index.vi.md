@@ -1,6 +1,6 @@
 ---
 title: "Cấu hình giám sát CloudWatch"
-date: 2024-01-01
+date: 2026-12-11
 weight: 6
 chapter: false
 pre: " <b> 5.6. </b> "
@@ -28,13 +28,19 @@ EC2 instance sử dụng IAM Role `PMB-EC2-Role`, trong đó có managed policy 
 
 Agent thu thập log từ systemd journal của `pmb-backend.service` và chuyển tiếp dữ liệu đến log group `/pmb/backend`.
 
+<img width="1917" height="931" alt="cloudwatch-agent" src="https://github.com/user-attachments/assets/20a5a8ec-d702-408a-bf27-86d69dbd7e62" />
+
 #### CloudWatch Logs
 
 Amazon CloudWatch Logs lưu trữ application logs được thu thập từ Backend P.M.B.
 
 Log group `/pmb/backend` được cấu hình thời gian lưu trữ là 7 ngày. Log stream sử dụng EC2 instance ID để xác định nguồn phát sinh log.
 
+<img width="1917" height="927" alt="cloudwatch-log-group" src="https://github.com/user-attachments/assets/fc77e2b1-df70-4add-b1ac-27edfb9a0309" />
+
 Các log được thu thập bao gồm thông báo khởi động Backend, quá trình khởi tạo Room Manager và các sự kiện multiplayer của ứng dụng. Những dữ liệu này giúp kiểm tra hoạt động của Backend và hỗ trợ xử lý sự cố khi ứng dụng phát sinh hành vi bất thường.
+
+<img width="1917" height="927" alt="cloudwatch-log-stream" src="https://github.com/user-attachments/assets/3fdce224-cc3e-404e-a3b1-1631d998ccaa" />
 
 #### EC2 Monitoring Metrics
 
@@ -45,3 +51,5 @@ Các chỉ số này giúp theo dõi mức sử dụng tài nguyên và trạng 
 Trong phạm vi MVP hiện tại, hệ thống sử dụng Basic Monitoring mà không bật Detailed Monitoring hoặc tạo thêm Dashboard và Alarms.
 
 Thông qua CloudWatch Logs và các chỉ số giám sát EC2, nhóm có thể kiểm tra hoạt động của Backend và theo dõi instance mà không cần truy cập trực tiếp vào máy chủ mỗi khi muốn xem log.
+
+<img width="1917" height="931" alt="ec2-monitoring" src="https://github.com/user-attachments/assets/cc57f410-0b68-4ef9-a17e-cfa68da359e2" />

@@ -1,6 +1,6 @@
 ---
 title: "Deploy Backend on Amazon EC2"
-date: 2024-01-01
+date: 2026-12-11
 weight: 3
 chapter: false
 pre: " <b> 5.3. </b> "
@@ -26,7 +26,7 @@ The EC2 instance uses the following configuration:
 
 The instance is associated with the IAM Role `PMB-EC2-Role`, which provides the permissions required for Systems Manager access and CloudWatch Agent operation.
 
-![P.M.B EC2 Instance](/images/5-Workshop/5.3-Deploy-Backend-EC2/ec2-instance.png)
+<img width="1917" height="927" alt="ec2-instance" src="https://github.com/user-attachments/assets/aaceaaa2-8ef2-48c2-8a8b-f081a7ae64a3" />
 
 **Security Group Configuration**
 
@@ -36,7 +36,7 @@ This configuration allows CloudFront to forward API and Socket.IO requests to th
 
 The EC2 instance is accessed through **AWS Systems Manager Session Manager**, so an inbound SSH rule is not required for the normal administration workflow.
 
-![P.M.B EC2 Security Group](/images/5-Workshop/5.3-Deploy-Backend-EC2/security-group.png)
+<img width="1917" height="932" alt="security-group" src="https://github.com/user-attachments/assets/e45c1494-c2cc-4843-afb9-dc5a0644f3d6" />
 
 #### Backend Deployment and Service Configuration
 
@@ -52,9 +52,10 @@ Open the AWS Management Console and navigate to:
 4. Open the **Session Manager** tab.
 5. Select **Connect** to start a terminal session.
 
-![Step 1 - Open AWS Systems Manager Session Manager](/images/5-Workshop/5.3-Deploy-Backend-EC2/ssm-session-1.png)
+<img width="1917" height="928" alt="ssm-session-1" src="https://github.com/user-attachments/assets/817220dc-0443-4988-9378-97f0d790e5c3" />
 
-![Step 2 - Successfully Connected to EC2](/images/5-Workshop/5.3-Deploy-Backend-EC2/ssm-session-2.png)
+<img width="1917" height="927" alt="ssm-session-2" src="https://github.com/user-attachments/assets/2b4885f7-45c0-4f2c-87cb-42cea135e971" />
+
 
 **2. Verify the Backend Environment**
 
@@ -128,8 +129,7 @@ To enable automatic startup when the instance boots:
 ```bash
 sudo systemctl enable pmb-backend.service
 ```
-
-![P.M.B Backend Service](/images/5-Workshop/5.3-Deploy-Backend-EC2/backend-service.png)
+<img width="1917" height="226" alt="backend-service" src="https://github.com/user-attachments/assets/6d5e9ef2-9be5-408d-b554-8de3655a5ee9" />
 
 #### Backend Verification
 
@@ -167,6 +167,6 @@ https://d33idfqhytfp33.cloudfront.net/api/health
 
 A successful response confirms that the request can reach the backend through the CloudFront distribution.
 
-![P.M.B Backend Health Check](/images/5-Workshop/5.3-Deploy-Backend-EC2/backend-health.png)
+<img width="1917" height="316" alt="backend-health" src="https://github.com/user-attachments/assets/c687902e-39a7-4d20-aa9b-a373516f4af8" />
 
 After completing these checks, the P.M.B backend is ready to receive application requests. The following sections describe how to host the frontend on Amazon S3 and configure Amazon CloudFront to connect the frontend with the backend.

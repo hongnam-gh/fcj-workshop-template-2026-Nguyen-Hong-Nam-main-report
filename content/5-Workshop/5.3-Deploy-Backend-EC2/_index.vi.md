@@ -1,6 +1,6 @@
 ---
 title: "Triển khai Backend trên Amazon EC2"
-date: 2024-01-01
+date: 2026-12-11
 weight: 3
 chapter: false
 pre: " <b> 5.3. </b> "
@@ -26,7 +26,7 @@ EC2 instance sử dụng cấu hình sau:
 
 Instance được gắn IAM Role `PMB-EC2-Role`, cung cấp các quyền cần thiết để sử dụng Systems Manager và vận hành CloudWatch Agent.
 
-![P.M.B EC2 Instance](/images/5-Workshop/5.3-Deploy-Backend-EC2/ec2-instance.png)
+<img width="1917" height="927" alt="ec2-instance" src="https://github.com/user-attachments/assets/20f9ef38-6e95-460c-b1d4-f25404dc60f5" />
 
 **Cấu hình Security Group**
 
@@ -36,7 +36,8 @@ Cấu hình này cho phép CloudFront chuyển tiếp các yêu cầu API và So
 
 EC2 instance được truy cập thông qua **AWS Systems Manager Session Manager**, do đó không cần tạo inbound SSH rule cho quy trình quản trị thông thường.
 
-![P.M.B EC2 Security Group](/images/5-Workshop/5.3-Deploy-Backend-EC2/security-group.png)
+<img width="1917" height="932" alt="security-group" src="https://github.com/user-attachments/assets/191c9c57-1c8b-4b66-b557-6b3647578e89" />
+
 
 #### Triển khai Backend và cấu hình Service
 
@@ -52,9 +53,9 @@ Mở AWS Management Console và thực hiện các bước sau:
 4. Mở tab **Session Manager**.
 5. Chọn **Connect** để bắt đầu phiên terminal.
 
-![Step 1 - Open AWS Systems Manager Session Manager](/images/5-Workshop/5.3-Deploy-Backend-EC2/ssm-session-1.png)
+<img width="1917" height="928" alt="ssm-session-1" src="https://github.com/user-attachments/assets/e9f55a2a-66da-4302-8d30-66aa96aa9b95" />
 
-![Step 2 - Successfully Connected to EC2](/images/5-Workshop/5.3-Deploy-Backend-EC2/ssm-session-2.png)
+<img width="1917" height="927" alt="ssm-session-2" src="https://github.com/user-attachments/assets/5805fe13-c832-46e7-ac7c-c1b953eeed2c" />
 
 **2. Kiểm tra môi trường Backend**
 
@@ -129,7 +130,7 @@ Kích hoạt service tự động khởi chạy khi EC2 instance khởi động:
 sudo systemctl enable pmb-backend.service
 ```
 
-![P.M.B Backend Service](/images/5-Workshop/5.3-Deploy-Backend-EC2/backend-service.png)
+<img width="1917" height="226" alt="backend-service" src="https://github.com/user-attachments/assets/cf82ee9f-237c-48b2-985c-76b41ea5f763" />
 
 #### Kiểm tra hoạt động của Backend
 
@@ -167,6 +168,6 @@ https://d33idfqhytfp33.cloudfront.net/api/health
 
 Response thành công xác nhận yêu cầu có thể đi qua CloudFront distribution và đến backend.
 
-![P.M.B Backend Health Check](/images/5-Workshop/5.3-Deploy-Backend-EC2/backend-health.png)
+<img width="1917" height="316" alt="backend-health" src="https://github.com/user-attachments/assets/7c2ec69f-eb61-4b9d-b688-b8b5297f6650" />
 
 Sau khi hoàn thành các bước kiểm tra, backend P.M.B đã sẵn sàng tiếp nhận các yêu cầu từ ứng dụng. Các phần tiếp theo sẽ trình bày cách lưu trữ frontend trên Amazon S3 và cấu hình Amazon CloudFront để kết nối frontend với backend.

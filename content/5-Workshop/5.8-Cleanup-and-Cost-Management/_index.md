@@ -1,6 +1,6 @@
 ---
 title: "Cleanup and Cost Management"
-date: 2024-01-01
+date: 2026-12-11
 weight: 8
 chapter: false
 pre: " <b> 5.8. </b> "
@@ -16,7 +16,7 @@ Before cleaning up the infrastructure, the AWS Billing dashboard and AWS Budgets
 
 The AWS Billing dashboard was used to review the estimated charges for December 2026. At the time of inspection, the estimated grand total was USD 0.00, with the account's available plan and credits taken into consideration.
 
-![AWS billing overview before cleanup](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-cost-before-cleanup.png)
+<img width="1917" height="863" alt="aws-cost-before-cleanup" src="https://github.com/user-attachments/assets/fefdb641-9607-4f9b-a13a-bb59ed39c3f4" />
 
 ### AWS Budget Review
 
@@ -30,7 +30,7 @@ The `PMB-Monthly-Cost-Budget` budget was configured with a monthly limit of USD 
 
 The forecasted amount represents an estimate rather than actual spending.
 
-![AWS budget overview before cleanup](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-budget-before-cleanup.png)
+<img width="1917" height="930" alt="aws-budget-before-cleanup" src="https://github.com/user-attachments/assets/941c0171-4242-44d2-878e-953d6f8b6036" />
 
 ### AWS Pricing Calculator Estimate
 
@@ -60,7 +60,7 @@ The CloudFront traffic values were illustrative assumptions, while the CloudWatc
 
 The cost estimate was exported as a CSV file for record-keeping and future cost comparison.
 
-[Download PMB AWS MVP Cost Estimate (CSV)](/files/5-Workshop/5.8-Cleanup-and-Cost-Management/PMB-AWS-MVP-Cost-Estimate.csv)
+[PMB-AWS-MVP-Cost-Estimate.csv](https://github.com/user-attachments/files/36619477/PMB-AWS-MVP-Cost-Estimate.csv)
 
 The estimated amount is not an actual AWS bill. Actual charges may vary depending on resource usage, applicable free-tier benefits, credits, discounts, and other pricing conditions.
 
@@ -82,7 +82,7 @@ The resource inventory included:
 
 The inventory was reviewed before deletion to identify dependencies and avoid removing resources that might still be required.
 
-![AWS resource inventory before cleanup](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-resource-inventory.png)
+<img width="3829" height="2792" alt="aws-resource-inventory" src="https://github.com/user-attachments/assets/24a6056b-78e9-41e3-bef6-06e7e220b639" />
 
 ### Resource Cleanup
 
@@ -99,7 +99,7 @@ The cleanup process was planned around the project architecture:
 
 Shared or externally managed resources, including MongoDB Atlas, must not be deleted without authorization.
 
-![AWS resource cleanup process](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-cleanup-process.png)
+<img width="4484" height="2812" alt="aws-cleanup-process" src="https://github.com/user-attachments/assets/949e9ec4-40c5-426c-a395-4e4cd3445682" />
 
 ### Cleanup Verification
 
@@ -109,7 +109,7 @@ The verification includes checking the EC2 instance state, Elastic IP allocation
 
 AWS Billing should also be reviewed again after the cleanup because billing information may take time to reflect resource changes.
 
-![AWS cleanup verification](/images/5-Workshop/5.8-Cleanup-and-Cost-Management/aws-cleanup-verification.png)
+<img width="3862" height="3974" alt="aws-cleanup-verification" src="https://github.com/user-attachments/assets/b2012906-24d2-446c-8453-7796bae89075" />
 
 ### Conclusion
 
